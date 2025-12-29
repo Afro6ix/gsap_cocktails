@@ -16,11 +16,11 @@ const App = () => {
 	<main>
 	 <Navbar />
 	 <Hero />
-	 {/* <Cocktails /> */}
-	 {/* <About /> */}
-	 {/* <Art /> */}
-	 {/* <Menu /> */}
-	 {/* <Contact /> */}
+	 <Cocktails />
+	 <About />
+	 <Art />
+	 <Menu />
+	 <Contact />
 	</main>
  )
 }
